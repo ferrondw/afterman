@@ -17,12 +17,20 @@ MonoBehaviour:
   ApproachSpeed: 5
   Notes:
   - Length: 1
-    Position: 0
-  - Length: 3
     Position: 1
+  - Length: 3
+    Position: 0
   - Length: 2
     Position: 3
   - Length: 3
     Position: 1
   - Length: 4
     Position: 2
+  - Length: 2
+    Position: 1
+  - Length: 2
+    Position: 3
+  - Length: 1
+    Position: 0
+  - Length: 1
+    Position: 1
