@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f2f7ce6aa45daa4fb932eac379f8154, type: 3}
+  m_Name: Space
+  m_EditorClassIdentifier: 
+  Song: {fileID: 8300000, guid: 355562c2d385cd8419e93ba2369e7444, type: 3}
+  BPM: 150
+  ApproachSpeed: 5
+  Notes:
+  - Length: 1
+    Position: 0
+  - Length: 3
+    Position: 1
+  - Length: 2
+    Position: 3
+  - Length: 3
+    Position: 1
+  - Length: 4
+    Position: 2
